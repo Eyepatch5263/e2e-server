@@ -1,0 +1,19 @@
+{
+  "name": "e2ee-relay-server",
+  "version": "1.0.0",
+  "description": "Zero-knowledge E2EE chat relay server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "ws": "^8.19.0"
+  }
+}
